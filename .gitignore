@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+
+Fake.csv
+True.csv
+
+.DS_Store
+.vscode/
